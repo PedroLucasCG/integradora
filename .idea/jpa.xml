@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="integradora" name="Integradora-PU" framework="JPA" ormUnit="integradora:Integradora-PU" defaultDataSourceId="a8e63927-c06b-41a2-8f56-482a8fa64ae4" />
+    </persistence-units>
+  </component>
+</project>

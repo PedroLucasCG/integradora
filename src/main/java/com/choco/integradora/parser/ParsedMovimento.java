@@ -1,0 +1,4 @@
+package com.choco.integradora.parser;
+
+public class ParsedMovimento {
+}
