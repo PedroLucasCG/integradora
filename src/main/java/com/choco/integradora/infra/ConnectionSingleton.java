@@ -21,11 +21,7 @@ public final class ConnectionSingleton {
             props.put("jakarta.persistence.jdbc.driver", "org.sqlite.JDBC");
             props.put("jakarta.persistence.jdbc.url", "jdbc:sqlite:integradora.db");
             props.put("hibernate.dialect", "org.hibernate.community.dialect.SQLiteDialect");
-
             props.put("hibernate.hbm2ddl.auto", "update");
-
-            props.put("hibernate.show_sql", "true");
-            props.put("hibernate.format_sql", "true");
 
             return Persistence.createEntityManagerFactory("Integradora-PU", props);
         } catch (Exception ex) {
